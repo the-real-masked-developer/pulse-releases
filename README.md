@@ -1,61 +1,49 @@
 <div align="center">
 
-<img src="assets/pulse-icon.png" width="104" alt="Pulse" />
+<img src="assets/pulse-icon.png" width="108" alt="Pulse Diamond Chromatic headset" />
 
 # Pulse
 
 **Less noise. More voice.**
 
-Private voice and social spaces for your closest friends.<br>
-Designed for Windows, built around natural conversations.
+Private voice and chat for your friends. Six permanent rooms, up to ten participants per room. Designed for Windows.
 
-[**Download for Windows**](https://github.com/the-real-masked-developer/pulse-releases/releases/latest) · [Release history](https://github.com/the-real-masked-developer/pulse-releases/releases)
-
-**Pre-release development · First signed public release pending**
+[Download for Windows](https://github.com/the-real-masked-developer/pulse-releases/releases/latest) · [Release history](https://github.com/the-real-masked-developer/pulse-releases/releases)
 
 </div>
 
-![Pulse voice room design preview](assets/room.svg)
+![Pulse desktop workspace illustration](assets/workspace.svg)
 
-*Diamond Chromatic — deep midnight surfaces, soft glass and iridescent accents.*
+*Code-aligned illustration of the published 0.1.1 layout with fictional profiles and example measurements. Not a Windows screenshot.*
 
-## Your people. Your space.
+## Your people, your space
 
-Create a voice room for up to six friends, invite trusted devices and make every conversation feel like home. Pulse prioritizes direct, encrypted peer-to-peer voice connections and is designed to recover from changing network conditions without requiring a permanent central voice server.
+- Six shared voice rooms with up to ten participants each, individual volume controls and shared nicknames.
+- Private calls, friend requests, presence and a private messenger.
+- Shared room chat with 48-hour retention; private messages stored on participating devices.
+- Twenty-four original banner presets, custom backgrounds and join sounds, seasonal glass themes.
+- Direct-first encrypted WebRTC/Opus audio, with optional consenting peer-assisted recovery.
 
-- **Private voice rooms:** small groups, individual volume controls and live connection indicators.
-- **Friends and messaging:** private conversations, presence and live call invitations.
-- **Personalization:** panoramic friend-card backgrounds, custom join sounds and seasonal glass themes.
-- **Voice Studio:** local microphone processing, noise suppression, gain and voice activation controls.
-- **Adaptive Mesh:** direct-first voice routing with optional peer-assisted recovery when available.
-- **Seamless updates:** signed Windows installers and an in-app updater designed to defer installation until calls and games have ended.
+Pulse uses an authenticated free directory and signaling service, not a permanent audio server. Shared room chat is not end-to-end encrypted. Private message files are not encrypted at rest. Restrictive networks may prevent audio connectivity if no usable relay is reachable.
 
-## Stay close
+## Voice Studio
 
-![Friends and live call invitations — design preview](assets/social.svg)
+![Voice Studio illustration](assets/voice-studio.svg)
 
-## Make your voice yours
+Local microphone processing, noise reduction, isolation intensity, gain, activation threshold and microphone test. Available processing engines depend on the machine.
 
-![Voice Studio — design preview](assets/voice-studio.svg)
+## Get started
 
-## Stay up to date
+1. Download the latest published Windows x64 setup executable.
+2. Install and open Pulse.
+3. Open or paste a trusted room invitation and complete first-device authorization.
+4. Join a fixed room or call an accepted friend privately.
 
-![Seamless Update — design preview](assets/update.svg)
+Stable updates use Tauri signature verification and idle-aware controls. Windows SmartScreen may show a warning: Tauri updater signatures are not Windows Authenticode certificates.
 
-The first signed installer will be available on the [Releases page](https://github.com/the-real-masked-developer/pulse-releases/releases). Once it is published:
+The [latest release page](https://github.com/the-real-masked-developer/pulse-releases/releases/latest) is the authoritative published version. The interface illustrations describe 0.1.1; physical network and audio performance vary by device and connection.
 
-1. Download the Windows x64 setup executable.
-2. Run the installer and open Pulse.
-3. Accept a trusted invitation to join your private circle.
-4. Future published stable versions can be delivered through Pulse's signed updater.
-
-Windows SmartScreen may display a warning because the Tauri updater signature is not a Windows Authenticode certificate.
-
-## Release status
-
-Pulse is currently in pre-release development. The illustrations above are interface mockups, not live screenshots or performance measurements. Features and appearance may change; real-world multi-device connectivity and end-to-end update validation are ongoing.
-
-This repository contains public distribution assets and documentation only. No account credentials or private signing keys are distributed here.
+This repository contains public distribution assets and documentation only.
 
 <div align="center">
 
